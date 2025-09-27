@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-reverse-order-using-recursion\print-pyramind-reverse-order-using-recursion\bin\Debug\print-pyramind-reverse-order-using-recursion.exe.config
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-reverse-order-using-recursion\print-pyramind-reverse-order-using-recursion\bin\Debug\print-pyramind-reverse-order-using-recursion.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-reverse-order-using-recursion\print-pyramind-reverse-order-using-recursion\bin\Debug\print-pyramind-reverse-order-using-recursion.pdb
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-reverse-order-using-recursion\print-pyramind-reverse-order-using-recursion\obj\Debug\print-pyramind-reverse-order-using-recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-reverse-order-using-recursion\print-pyramind-reverse-order-using-recursion\obj\Debug\print-pyramind-reverse-order-using-recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-reverse-order-using-recursion\print-pyramind-reverse-order-using-recursion\obj\Debug\print-pyramind-reverse-order-using-recursion.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-reverse-order-using-recursion\print-pyramind-reverse-order-using-recursion\obj\Debug\print-pyramind-reverse-order-using-recursion.pdb

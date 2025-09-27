@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-pyramin-star-pattern\Print-pyramin-star-pattern\bin\Debug\Print-pyramin-star-pattern.exe.config
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-pyramin-star-pattern\Print-pyramin-star-pattern\bin\Debug\Print-pyramin-star-pattern.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-pyramin-star-pattern\Print-pyramin-star-pattern\bin\Debug\Print-pyramin-star-pattern.pdb
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-pyramin-star-pattern\Print-pyramin-star-pattern\obj\Debug\Print-pyramin-star-pattern.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-pyramin-star-pattern\Print-pyramin-star-pattern\obj\Debug\Print-pyramin-star-pattern.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-pyramin-star-pattern\Print-pyramin-star-pattern\obj\Debug\Print-pyramin-star-pattern.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-pyramin-star-pattern\Print-pyramin-star-pattern\obj\Debug\Print-pyramin-star-pattern.pdb
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-pyramin-star-pattern\Print-pyramin-star-pattern\obj\Debug\Print-pyramin-star-pattern.exe.config

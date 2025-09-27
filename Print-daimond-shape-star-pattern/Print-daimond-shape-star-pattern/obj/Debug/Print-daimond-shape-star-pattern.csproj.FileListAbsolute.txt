@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-daimond-shape-star-pattern\Print-daimond-shape-star-pattern\bin\Debug\Print-daimond-shape-star-pattern.exe.config
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-daimond-shape-star-pattern\Print-daimond-shape-star-pattern\bin\Debug\Print-daimond-shape-star-pattern.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-daimond-shape-star-pattern\Print-daimond-shape-star-pattern\bin\Debug\Print-daimond-shape-star-pattern.pdb
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-daimond-shape-star-pattern\Print-daimond-shape-star-pattern\obj\Debug\Print-daimond-shape-star-pattern.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-daimond-shape-star-pattern\Print-daimond-shape-star-pattern\obj\Debug\Print-daimond-shape-star-pattern.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-daimond-shape-star-pattern\Print-daimond-shape-star-pattern\obj\Debug\Print-daimond-shape-star-pattern.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-daimond-shape-star-pattern\Print-daimond-shape-star-pattern\obj\Debug\Print-daimond-shape-star-pattern.pdb
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-daimond-shape-star-pattern\Print-daimond-shape-star-pattern\obj\Debug\Print-daimond-shape-star-pattern.exe.config

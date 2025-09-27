@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Patern-orint-Example\Pritn-integer-pattern\Pritn-integer-pattern\bin\Debug\Pritn-integer-pattern.exe.config
+C:\Users\Pooja\Desktop\Patern-orint-Example\Pritn-integer-pattern\Pritn-integer-pattern\bin\Debug\Pritn-integer-pattern.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Pritn-integer-pattern\Pritn-integer-pattern\bin\Debug\Pritn-integer-pattern.pdb
+C:\Users\Pooja\Desktop\Patern-orint-Example\Pritn-integer-pattern\Pritn-integer-pattern\obj\Debug\Pritn-integer-pattern.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Pritn-integer-pattern\Pritn-integer-pattern\obj\Debug\Pritn-integer-pattern.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Pritn-integer-pattern\Pritn-integer-pattern\obj\Debug\Pritn-integer-pattern.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Pritn-integer-pattern\Pritn-integer-pattern\obj\Debug\Pritn-integer-pattern.pdb

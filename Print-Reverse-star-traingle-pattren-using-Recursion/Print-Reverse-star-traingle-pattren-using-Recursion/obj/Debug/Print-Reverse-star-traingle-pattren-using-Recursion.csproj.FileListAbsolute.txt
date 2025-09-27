@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Reverse-star-traingle-pattren-using-Recursion\Print-Reverse-star-traingle-pattren-using-Recursion\bin\Debug\Print-Reverse-star-traingle-pattren-using-Recursion.exe.config
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Reverse-star-traingle-pattren-using-Recursion\Print-Reverse-star-traingle-pattren-using-Recursion\bin\Debug\Print-Reverse-star-traingle-pattren-using-Recursion.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Reverse-star-traingle-pattren-using-Recursion\Print-Reverse-star-traingle-pattren-using-Recursion\bin\Debug\Print-Reverse-star-traingle-pattren-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Reverse-star-traingle-pattren-using-Recursion\Print-Reverse-star-traingle-pattren-using-Recursion\obj\Debug\Print-Reverse-star-traingle-pattren-using-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Reverse-star-traingle-pattren-using-Recursion\Print-Reverse-star-traingle-pattren-using-Recursion\obj\Debug\Print-Reverse-star-traingle-pattren-using-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Reverse-star-traingle-pattren-using-Recursion\Print-Reverse-star-traingle-pattren-using-Recursion\obj\Debug\Print-Reverse-star-traingle-pattren-using-Recursion.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Reverse-star-traingle-pattren-using-Recursion\Print-Reverse-star-traingle-pattren-using-Recursion\obj\Debug\Print-Reverse-star-traingle-pattren-using-Recursion.pdb

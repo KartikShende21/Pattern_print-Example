@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traingle-in-reverse-pattern\Print-star-traingle-in-reverse-pattern\bin\Debug\Print-star-traingle-in-reverse-pattern.exe.config
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traingle-in-reverse-pattern\Print-star-traingle-in-reverse-pattern\bin\Debug\Print-star-traingle-in-reverse-pattern.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traingle-in-reverse-pattern\Print-star-traingle-in-reverse-pattern\bin\Debug\Print-star-traingle-in-reverse-pattern.pdb
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traingle-in-reverse-pattern\Print-star-traingle-in-reverse-pattern\obj\Debug\Print-star-traingle-in-reverse-pattern.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traingle-in-reverse-pattern\Print-star-traingle-in-reverse-pattern\obj\Debug\Print-star-traingle-in-reverse-pattern.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traingle-in-reverse-pattern\Print-star-traingle-in-reverse-pattern\obj\Debug\Print-star-traingle-in-reverse-pattern.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traingle-in-reverse-pattern\Print-star-traingle-in-reverse-pattern\obj\Debug\Print-star-traingle-in-reverse-pattern.pdb

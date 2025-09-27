@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-star-using-recursion-method\print-pyramind-star-using-recursion-method\bin\Debug\print-pyramind-star-using-recursion-method.exe.config
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-star-using-recursion-method\print-pyramind-star-using-recursion-method\bin\Debug\print-pyramind-star-using-recursion-method.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-star-using-recursion-method\print-pyramind-star-using-recursion-method\bin\Debug\print-pyramind-star-using-recursion-method.pdb
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-star-using-recursion-method\print-pyramind-star-using-recursion-method\obj\Debug\print-pyramind-star-using-recursion-method.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-star-using-recursion-method\print-pyramind-star-using-recursion-method\obj\Debug\print-pyramind-star-using-recursion-method.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-star-using-recursion-method\print-pyramind-star-using-recursion-method\obj\Debug\print-pyramind-star-using-recursion-method.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\print-pyramind-star-using-recursion-method\print-pyramind-star-using-recursion-method\obj\Debug\print-pyramind-star-using-recursion-method.pdb

@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Daimond-paterrn-using-Recursion\Print-Daimond-paterrn-using-Recursion\bin\Debug\Print-Daimond-paterrn-using-Recursion.exe.config
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Daimond-paterrn-using-Recursion\Print-Daimond-paterrn-using-Recursion\bin\Debug\Print-Daimond-paterrn-using-Recursion.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Daimond-paterrn-using-Recursion\Print-Daimond-paterrn-using-Recursion\bin\Debug\Print-Daimond-paterrn-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Daimond-paterrn-using-Recursion\Print-Daimond-paterrn-using-Recursion\obj\Debug\Print-Daimond-paterrn-using-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Daimond-paterrn-using-Recursion\Print-Daimond-paterrn-using-Recursion\obj\Debug\Print-Daimond-paterrn-using-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Daimond-paterrn-using-Recursion\Print-Daimond-paterrn-using-Recursion\obj\Debug\Print-Daimond-paterrn-using-Recursion.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Daimond-paterrn-using-Recursion\Print-Daimond-paterrn-using-Recursion\obj\Debug\Print-Daimond-paterrn-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-Daimond-paterrn-using-Recursion\Print-Daimond-paterrn-using-Recursion\obj\Debug\Print-Daimond-paterrn-using-Recursion.exe.config

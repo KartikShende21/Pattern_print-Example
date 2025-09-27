@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traiangle-pattern\Print-star-traiangle-pattern\bin\Debug\Print-star-traiangle-pattern.exe.config
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traiangle-pattern\Print-star-traiangle-pattern\bin\Debug\Print-star-traiangle-pattern.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traiangle-pattern\Print-star-traiangle-pattern\bin\Debug\Print-star-traiangle-pattern.pdb
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traiangle-pattern\Print-star-traiangle-pattern\obj\Debug\Print-star-traiangle-pattern.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traiangle-pattern\Print-star-traiangle-pattern\obj\Debug\Print-star-traiangle-pattern.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traiangle-pattern\Print-star-traiangle-pattern\obj\Debug\Print-star-traiangle-pattern.exe
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traiangle-pattern\Print-star-traiangle-pattern\obj\Debug\Print-star-traiangle-pattern.pdb
+C:\Users\Pooja\Desktop\Patern-orint-Example\Print-star-traiangle-pattern\Print-star-traiangle-pattern\obj\Debug\Print-star-traiangle-pattern.exe.config

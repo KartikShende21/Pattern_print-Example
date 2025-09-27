@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\Desktop\\Patern-orint-Example\\Print-Reverse-star-traingle-pattren-using-Recursion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49D0A47B-D029-4933-B554-EFFFDEE50694}|Print-Reverse-star-traingle-pattren-using-Recursion\\Print-Reverse-star-traingle-pattren-using-Recursion.csproj|c:\\users\\pooja\\desktop\\patern-orint-example\\print-reverse-star-traingle-pattren-using-recursion\\print-reverse-star-traingle-pattren-using-recursion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49D0A47B-D029-4933-B554-EFFFDEE50694}|Print-Reverse-star-traingle-pattren-using-Recursion\\Print-Reverse-star-traingle-pattren-using-Recursion.csproj|solutionrelative:print-reverse-star-traingle-pattren-using-recursion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\Patern-orint-Example\\Print-Reverse-star-traingle-pattren-using-Recursion\\Print-Reverse-star-traingle-pattren-using-Recursion\\Program.cs",
+              "RelativeDocumentMoniker": "Print-Reverse-star-traingle-pattren-using-Recursion\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\Patern-orint-Example\\Print-Reverse-star-traingle-pattren-using-Recursion\\Print-Reverse-star-traingle-pattren-using-Recursion\\Program.cs",
+              "RelativeToolTip": "Print-Reverse-star-traingle-pattren-using-Recursion\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA2wCUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T09:21:43.822Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
